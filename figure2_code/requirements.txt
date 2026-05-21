@@ -1,0 +1,34 @@
+# Python dependencies for figure2_code/
+# Tested with Python 3.10 / 3.11.
+# Version floors are conservative; later releases compatible with these majors should also work.
+
+# Core scientific stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.7
+seaborn>=0.13
+
+# Survival analysis (panels 2l, 2m, ED2d)
+lifelines>=0.27
+scikit-learn>=1.3
+statsmodels>=0.14
+
+# IO / serialisation
+pyarrow>=14
+joblib>=1.3
+tqdm>=4.65
+
+# ATAC genome tracks (panel 2f)
+pyBigWig>=0.3.22
+pysam>=0.22
+pybedtools>=0.9
+
+# GRN construction (01_grn_construction/)
+pyjaspar>=2.1
+adjustText>=1.0
+requests>=2.31
+
+# (Optional) interactive viewers used during exploration
+# plotly>=5.18
+# igv-notebook>=0.5
